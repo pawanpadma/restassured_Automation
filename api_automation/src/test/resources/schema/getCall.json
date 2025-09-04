@@ -1,0 +1,59 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Generated schema for Root",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "customerId": {
+        "type": "number"
+      },
+      "customerName": {
+        "type": "string"
+      },
+      "customerActive": {
+        "type": "boolean"
+      },
+      "duo_iot_enabled": {
+        "type": "boolean"
+      },
+      "am_enabled": {
+        "type": "boolean"
+      },
+      "locations": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "locationId": {
+              "type": "number"
+            },
+            "locationName": {
+              "type": "string"
+            },
+            "locationActive": {
+              "type": "boolean"
+            },
+            "maintenanceDetails": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "locationId",
+            "locationName",
+            "locationActive",
+            "maintenanceDetails"
+          ]
+        }
+      }
+    },
+    "required": [
+      "customerId",
+      "customerName",
+      "customerActive",
+      "duo_iot_enabled",
+      "am_enabled",
+      "locations"
+    ]
+  }
+}
